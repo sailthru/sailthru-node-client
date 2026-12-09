@@ -18,7 +18,7 @@
     "prepublishOnly": "npm test && npm run test:package"
   },
   "dependencies": {
-    "needle": "^3.2.0"
+    "needle": "^3.3.1"
   },
   "devDependencies": {
     "grunt": "^1.0.1",
